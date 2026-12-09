@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <!-- Tarjeta izquierda -->
+    <LinearLayout
+        android:id="@+id/tarjeta1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/imagenProducto1"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/nombreProducto1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/precioProducto1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/descripcionProducto1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gris_texto"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Tarjeta derecha -->
+    <LinearLayout
+        android:id="@+id/tarjeta2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <ImageView
+            android:id="@+id/imagenProducto2"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:id="@+id/nombreProducto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/precioProducto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/descripcionProducto2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/gris_texto"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</LinearLayout>

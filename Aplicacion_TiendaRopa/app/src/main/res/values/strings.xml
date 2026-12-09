@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Aplicacion_Tienda-Ropa</string>
+    <string name="titulo_productos">Productos</string>
+    <string name="texto_busqueda">Buscar productos...</string>
+    <string name="descripcion_menu">Abrir menu</string>
+
+    <!-- Buscador -->
+    <string name="buscar_es">Buscar</string>
+    <string name="buscar_eu">Bilatu</string>
+
+    <!-- Menu: castellano -->
+    <string name="menu_catalogo_es">Catalogo</string>
+    <string name="menu_contacto_es">Contacto</string>
+    <string name="menu_idioma_es">Idioma:</string>
+    <string name="menu_categorias_es">Categorias</string>
+
+    <!-- Menu: euskera -->
+    <string name="menu_catalogo_eu">Katalogoa</string>
+    <string name="menu_contacto_eu">Kontaktua</string>
+    <string name="menu_idioma_eu">Hizkuntza:</string>
+    <string name="menu_categorias_eu">Kategoriak</string>
+
+    <!-- Menu: opciones de idioma -->
+    <string name="idioma_es">ES</string>
+    <string name="idioma_eu">EU</string>
+
+    <!-- Categorias: castellano -->
+    <string name="cat_todo_es">Todo</string>
+    <string name="cat_camisetas_es">Camisetas</string>
+    <string name="cat_camisas_es">Camisas</string>
+    <string name="cat_pantalones_es">Pantalones</string>
+    <string name="cat_chaquetas_es">Chaquetas</string>
+    <string name="cat_sudaderas_es">Sudaderas</string>
+    <string name="cat_calzado_es">Calzado</string>
+    <string name="cat_accesorios_es">Accesorios</string>
+
+    <!-- Categorias: euskera -->
+    <string name="cat_todo_eu">Dena</string>
+    <string name="cat_camisetas_eu">Kamisetak</string>
+    <string name="cat_camisas_eu">Alkandorak</string>
+    <string name="cat_pantalones_eu">Prakak</string>
+    <string name="cat_chaquetas_eu">Jakak</string>
+    <string name="cat_sudaderas_eu">Sudaderak</string>
+    <string name="cat_calzado_eu">Oinetakoak</string>
+    <string name="cat_accesorios_eu">Osagarriak</string>
+
+    <!-- Contacto: castellano -->
+    <string name="contacto_llamar_es">Llamar</string>
+    <string name="contacto_mapa_es">Ver tienda en Google Maps</string>
+    <string name="contacto_gmail_es">Enviar correo</string>
+    <string name="titulo_contacto_es">Contacto con la Tienda</string>
+
+    <!-- Contacto: euskera -->
+    <string name="contacto_llamar_eu">Deitu</string>
+    <string name="contacto_mapa_eu">Ikusi denda Google Maps-en</string>
+    <string name="contacto_gmail_eu">Bidali mezua</string>
+    <string name="titulo_contacto_eu">Kontaktatu dendarekin</string>
+
+    <!-- Detalles: castellano -->
+    <string name="detalle_volver_es">Volver atras</string>
+    <string name="detalle_codigo_es">Codigo:</string>
+    <string name="detalle_titulo_es">Detalles:</string>
+
+    <!-- Detalles: euskera -->
+    <string name="detalle_volver_eu">Atzera itzuli</string>
+    <string name="detalle_codigo_eu">Kodea:</string>
+    <string name="detalle_titulo_eu">Xehetasunak:</string>
+</resources>

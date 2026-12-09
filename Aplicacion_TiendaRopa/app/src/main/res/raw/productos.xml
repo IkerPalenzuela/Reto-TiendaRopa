@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<productos>
+    <producto id="101">
+        <codigo>CAM001</codigo>
+        <nombre_es>Camiseta basica</nombre_es>
+        <nombre_eu>Oinarrizko kamiseta</nombre_eu>
+        <categoria_es>Camisetas</categoria_es>
+        <categoria_eu>Kamisetak</categoria_eu>
+        <descripcion_es>Camiseta de estilo clasico, con cuello redondo y manga corta. Su diseño sencillo permite combinarla facilmente con pantalones vaqueros, deportivos o bermudas. Es una prenda versatil para utilizar a diario y crear conjuntos informales.</descripcion_es>
+        <descripcion_eu>Estilo klasikoko kamiseta, lepo biribilekoa eta mahuka laburrekoa. Diseinu soilari esker, erraz konbina daiteke praka bakeroekin, kirol-prakekin edo bermudekin. Egunero erabiltzeko eta jantzi informalak osatzeko jantzi erabilgarria da.</descripcion_eu>
+        <precio>14.99</precio>
+        <stock>40</stock>
+        <img>camiseta_basica</img>
+    </producto>
+
+    <producto id="102">
+        <codigo>CAM002</codigo>
+        <nombre_es>Camiseta estampada</nombre_es>
+        <nombre_eu>Kamiseta estanpatua</nombre_eu>
+        <categoria_es>Camisetas</categoria_es>
+        <categoria_eu>Kamisetak</categoria_eu>
+        <descripcion_es>Camiseta de manga corta con un estampado decorativo en la parte delantera. Esta prenda aporta un toque de color y personalidad a los conjuntos informales. Puede combinarse con pantalones lisos y zapatillas para conseguir un estilo urbano y desenfadado.</descripcion_es>
+        <descripcion_eu>Aurrealdean estanpatu apaingarria duen mahuka laburreko kamiseta. Jantzi honek kolorea eta nortasuna ematen die jantzi informalei. Praka lisoekin eta zapatilekin konbina daiteke, hiriko estilo lasaia lortzeko.</descripcion_eu>
+        <precio>19.99</precio>
+        <stock>25</stock>
+        <img>camiseta_estampada</img>
+    </producto>
+
+    <producto id="103">
+        <codigo>PAN001</codigo>
+        <nombre_es>Pantalon vaquero</nombre_es>
+        <nombre_eu>Praka bakeroak</nombre_eu>
+        <categoria_es>Pantalones</categoria_es>
+        <categoria_eu>Prakak</categoria_eu>
+        <descripcion_es>Pantalon vaquero de corte recto, con cierre frontal y bolsillos para guardar pequenos objetos. Su diseño denim permite combinarlo con camisetas, camisas o sudaderas. Es una opcion adecuada para el uso diario y para crear conjuntos casuales durante todo el ano.</descripcion_es>
+        <descripcion_eu>Mozketa zuzeneko praka bakeroak, aurrealdeko itxiturarekin eta objektu txikiak gordetzeko poltsikoekin. Denim diseinuari esker, kamisetekin, alkandorekin edo sudaderekin konbina daitezke. Egunerokoan erabiltzeko eta urte osoan jantzi arruntak osatzeko aukera egokia da.</descripcion_eu>
+        <precio>39.99</precio>
+        <stock>30</stock>
+        <img>pantalon_vaquero</img>
+    </producto>
+
+    <producto id="104">
+        <codigo>PAN002</codigo>
+        <nombre_es>Pantalon deportivo</nombre_es>
+        <nombre_eu>Kirol-prakak</nombre_eu>
+        <categoria_es>Pantalones</categoria_es>
+        <categoria_eu>Prakak</categoria_eu>
+        <descripcion_es>Pantalon deportivo pensado para ofrecer comodidad durante el movimiento y las actividades cotidianas. Su estilo informal permite utilizarlo para entrenar, caminar o descansar. Combina especialmente bien con camisetas, sudaderas y zapatillas deportivas.</descripcion_es>
+        <descripcion_eu>Mugimenduan eta eguneroko jardueretan erosotasuna emateko pentsatutako kirol-prakak. Estilo informalari esker, entrenatzeko, ibiltzeko edo atseden hartzeko erabil daitezke. Bereziki ondo konbinatzen dira kamisetekin, sudaderekin eta kirol-zapatilekin.</descripcion_eu>
+        <precio>24.99</precio>
+        <stock>22</stock>
+        <img>pantalon_deportivo</img>
+    </producto>
+
+    <producto id="105">
+        <codigo>ABR001</codigo>
+        <nombre_es>Chaqueta vaquera</nombre_es>
+        <nombre_eu>Jaka bakeroa</nombre_eu>
+        <categoria_es>Chaquetas</categoria_es>
+        <categoria_eu>Jakak</categoria_eu>
+        <descripcion_es>Chaqueta vaquera de estilo clasico, con cierre delantero y bolsillos exteriores. Es una prenda versatil que puede llevarse sobre una camiseta o una sudadera fina cuando refresca. Su acabado denim combina facilmente con pantalones vaqueros, chinos y prendas de estilo casual.</descripcion_es>
+        <descripcion_eu>Estilo klasikoko jaka bakeroa, aurrealdeko itxiturarekin eta kanpoko poltsikoekin. Jantzi erabilgarria da, freskoa egiten duenean kamiseta baten edo sudadera mehe baten gainean eramateko. Denim akaberak erraz konbinatzen du praka bakeroekin, chinoekin eta estilo arrunteko jantziekin.</descripcion_eu>
+        <precio>49.99</precio>
+        <stock>10</stock>
+        <img>chaqueta_vaquera</img>
+    </producto>
+
+    <producto id="106">
+        <codigo>ABR002</codigo>
+        <nombre_es>Sudadera</nombre_es>
+        <nombre_eu>Sudadera</nombre_eu>
+        <categoria_es>Sudaderas</categoria_es>
+        <categoria_eu>Sudaderak</categoria_eu>
+        <descripcion_es>Sudadera de manga larga con capucha, diseñada para aportar comodidad y una capa adicional de abrigo. Su estilo deportivo e informal resulta adecuado para el dia a dia, los paseos o los momentos de descanso. Puede combinarse con pantalones deportivos o vaqueros.</descripcion_es>
+        <descripcion_eu>Mahuka luzeko kapuxadun sudadera, erosotasuna eta babes-geruza gehigarria emateko diseinatua. Kirol-estilo informalekoa da, egunerokorako, paseoetarako edo atsedenaldietarako egokia. Kirol-prakekin edo praka bakeroekin konbina daiteke.</descripcion_eu>
+        <precio>29.99</precio>
+        <stock>18</stock>
+        <img>sudadera</img>
+    </producto>
+
+    <producto id="107">
+        <codigo>CAL001</codigo>
+        <nombre_es>Zapatillas deportivas</nombre_es>
+        <nombre_eu>Kirol-zapatilak</nombre_eu>
+        <categoria_es>Calzado</categoria_es>
+        <categoria_eu>Oinetakoak</categoria_eu>
+        <descripcion_es>Zapatillas deportivas con una parte superior ligera y una suela diseñada para proporcionar comodidad al caminar. Su estilo versatil permite utilizarlas tanto para actividades cotidianas como para conjuntos informales. Para entrenamientos especificos, conviene elegir un modelo adaptado al deporte que se vaya a practicar.</descripcion_es>
+        <descripcion_eu>Goiko zati arina eta ibiltzean erosotasuna emateko diseinatutako zoladun kirol-zapatilak. Estilo erabilgarriari esker, eguneroko jardueretarako zein jantzi informaletarako erabil daitezke. Entrenamendu espezifikoetarako, praktikatuko den kirolera egokitutako eredua aukeratzea komeni da.</descripcion_eu>
+        <precio>59.99</precio>
+        <stock>20</stock>
+        <img>zapatillas_deportivas</img>
+    </producto>
+
+    <producto id="108">
+        <codigo>CAL002</codigo>
+        <nombre_es>Botas</nombre_es>
+        <nombre_eu>Botak</nombre_eu>
+        <categoria_es>Calzado</categoria_es>
+        <categoria_eu>Oinetakoak</categoria_eu>
+        <descripcion_es>Botas de estilo casual que ofrecen una mayor cobertura del pie y del tobillo que un zapato convencional. Su diseño permite combinarlas con pantalones vaqueros, chinos y prendas de abrigo. Son una alternativa para completar conjuntos urbanos durante los meses mas frios.</descripcion_es>
+        <descripcion_eu>Estilo arrunteko botak, ohiko zapata batek baino oin eta orkatilaren estaldura handiagoa ematen dutenak. Diseinuari esker, praka bakeroekin, chinoekin eta abrigu-jantziekin konbina daitezke. Hilabete hotzenetan hiriko jantziak osatzeko alternatiba dira.</descripcion_eu>
+        <precio>69.99</precio>
+        <stock>12</stock>
+        <img>botas</img>
+    </producto>
+
+    <producto id="109">
+        <codigo>ACC001</codigo>
+        <nombre_es>Gorra</nombre_es>
+        <nombre_eu>Txanoa</nombre_eu>
+        <categoria_es>Accesorios</categoria_es>
+        <categoria_eu>Osagarriak</categoria_eu>
+        <descripcion_es>Gorra de estilo deportivo con visera curvada, pensada para complementar conjuntos informales y ayudar a proteger el rostro de la luz solar. Puede combinarse con camisetas, sudaderas y ropa deportiva. El ajuste dependera del sistema de cierre del modelo elegido.</descripcion_es>
+        <descripcion_eu>Kirol-estiloko txanoa, bisera kurbatuduna, jantzi informalak osatzeko eta aurpegia eguzki-argitik babesten laguntzeko pentsatua. Kamisetekin, sudaderekin eta kirol-arroparekin konbina daiteke. Doikuntza aukeratutako ereduaren itxiera-sistemaren araberakoa izango da.</descripcion_eu>
+        <precio>12.99</precio>
+        <stock>50</stock>
+        <img>gorra</img>
+    </producto>
+
+    <producto id="110">
+        <codigo>CAM003</codigo>
+        <nombre_es>Camisa casual</nombre_es>
+        <nombre_eu>Alkandora arrunta</nombre_eu>
+        <categoria_es>Camisas</categoria_es>
+        <categoria_eu>Alkandorak</categoria_eu>
+        <descripcion_es>Camisa casual de manga larga con cuello clasico y cierre frontal de botones. Su diseño permite llevarla abrochada para conseguir un aspecto mas cuidado o abierta sobre una camiseta para un estilo relajado. Puede combinarse con pantalones vaqueros o chinos para distintas ocasiones.</descripcion_es>
+        <descripcion_eu>Mahuka luzeko alkandora arrunta, lepo klasikoarekin eta aurrealdean botoizko itxiturarekin. Diseinuari esker, botoiak itxita eraman daiteke itxura zainduagoa lortzeko, edo irekita kamiseta baten gainean estilo lasaia lortzeko. Praka bakeroekin edo chinoekin konbina daiteke aukera desberdinetarako.</descripcion_eu>
+        <precio>34.99</precio>
+        <stock>14</stock>
+        <img>camisa_casual</img>
+    </producto>
+
+    <producto id="111">
+        <codigo>ACC002</codigo>
+        <nombre_es>Bufanda</nombre_es>
+        <nombre_eu>Bufanda</nombre_eu>
+        <categoria_es>Accesorios</categoria_es>
+        <categoria_eu>Osagarriak</categoria_eu>
+        <descripcion_es>Bufanda de tejido suave y calido, pensada para proteger el cuello del frio durante los meses de invierno. Su diseno sencillo permite combinarla con chaquetas, sudaderas y prendas de abrigo.</descripcion_es>
+        <descripcion_eu>Ehun leun eta beroko bufanda, neguko hilabeteetan lepoa hotzetik babesteko pentsatua. Diseinu soilari esker, jakekin, sudaderekin eta abrigu-jantziekin konbina daiteke.</descripcion_eu>
+        <precio>15.99</precio>
+        <stock>35</stock>
+        <img>bufanda</img>
+    </producto>
+
+    <producto id="112">
+        <codigo>ACC003</codigo>
+        <nombre_es>Calcetines</nombre_es>
+        <nombre_eu>Galtzerdiak</nombre_eu>
+        <categoria_es>Accesorios</categoria_es>
+        <categoria_eu>Osagarriak</categoria_eu>
+        <descripcion_es>Pack de calcetines de algodon con tejido transpirable, adecuados para el uso diario. Se pueden combinar con zapatillas, botas y calzado casual.</descripcion_es>
+        <descripcion_eu>Kotoizko galtzerdi-multzoa, ehun arnasgarriarekin, egunerokoan erabiltzeko egokia. Zapatilekin, botekin eta oinetako arruntekin konbina daitezke.</descripcion_eu>
+        <precio>8.99</precio>
+        <stock>60</stock>
+        <img>calcetines</img>
+    </producto>
+</productos>
