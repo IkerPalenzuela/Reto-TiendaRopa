@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<!-- Configuracion de Hibernate para conectar con MySQL (tienda_ropa) -->
+<hibernate-configuration>
+    <session-factory>
+
+        <!-- Datos de conexion a la base de datos local -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/tienda_ropa?sslMode=DISABLED&amp;allowPublicKeyRetrieval=true</property>
+        <property name="hibernate.connection.username">dam</property>
+        <property name="hibernate.connection.password">Dam2026!</property>
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQL8Dialect</property>
+
+        <!-- Muestra por consola las consultas SQL que genera Hibernate -->
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <!-- validate comprueba que las tablas coincidan sin borrar los datos existentes -->
+        <property name="hibernate.hbm2ddl.auto">validate</property>
+
+        <!-- Entidades mapeadas con anotaciones -->
+        <mapping class="es.plaiaundi.reto.orm.models.Categoria"/>
+        <mapping class="es.plaiaundi.reto.orm.models.Producto"/>
+
+    </session-factory>
+</hibernate-configuration>
